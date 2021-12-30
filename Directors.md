@@ -1,30 +1,23 @@
-## *GET* `:/movies`
-Get a list of all movies
+## *GET* `:/directors`
+Get a list of all directors
 
-## *GET* `:/movies/:id`
-Get a movie based on its id
+## *GET* `:/directors/:id`
+Get a director based on its id
 
-## *GET* `:/movies/search/findByDirectorEmail?email=<email>`
-Find all the movies that are under a director's email
+## *GET* `:/directors/search/findByEmail?email=<email>`
+Find a director that uses this email
 
-## *GET* `:/movies/search/findByDirectorId?id=<id>`
-Find all the movies that are under a director's id
+## *POST* `:/directors`
+Create a Director it requires the following data
+- firstName
+- lastName
+- email
 
-## *GET* `:/movies/search/findByDirectorName?firstName=<firstName>&lastName=<lastName>`
-Find all the movies that are under a director's name
+## *PATCH* `:/directors/:id`
+Update a director it can take the following data
+- firstName
+- lastName
+- email
 
-## *GET* `:/movies/search/findIfRatingIsAbove?amount=<amount>`
-Find all the movies that are above a certain average rating the amount can be a floating-point number
-
-## *POST* `:/movies`
-Create a Movie it requires the following data
-- title
-- director (URI Format) e.g. /directors/1
-
-## *PATCH* `:/movies/:id`
-Update a movie it can take the following data
-- title
-- director (URI Format) e.g. /directors/1
-
-## *DELETE* `:/movies/:id`
-Delete a movie
+## *DELETE* `:/directors/:id`
+Delete a director
