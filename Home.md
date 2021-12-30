@@ -1,3 +1,3 @@
 Welcome to the MovieCatalog wiki!
 
-Please the table of contents to look at api endpoints
+Please the Pages on the right and the different REST resources will show the the different endpoints
